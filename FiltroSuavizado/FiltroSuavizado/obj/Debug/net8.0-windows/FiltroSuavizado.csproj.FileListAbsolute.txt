@@ -1,0 +1,16 @@
+C:\Users\HP\Desktop\UMSA\SEXTO SEMESTRE\MULTIMEDIA INF-263\PRACTICA1\FiltroSuavizado\FiltroSuavizado\obj\Debug\net8.0-windows\FiltroSuavizado.Form1.resources
+C:\Users\HP\Desktop\UMSA\SEXTO SEMESTRE\MULTIMEDIA INF-263\PRACTICA1\FiltroSuavizado\FiltroSuavizado\obj\Debug\net8.0-windows\FiltroSuavizado.csproj.GenerateResource.cache
+C:\Users\HP\Desktop\UMSA\SEXTO SEMESTRE\MULTIMEDIA INF-263\PRACTICA1\FiltroSuavizado\FiltroSuavizado\obj\Debug\net8.0-windows\FiltroSuavizado.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\UMSA\SEXTO SEMESTRE\MULTIMEDIA INF-263\PRACTICA1\FiltroSuavizado\FiltroSuavizado\obj\Debug\net8.0-windows\FiltroSuavizado.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\UMSA\SEXTO SEMESTRE\MULTIMEDIA INF-263\PRACTICA1\FiltroSuavizado\FiltroSuavizado\obj\Debug\net8.0-windows\FiltroSuavizado.AssemblyInfo.cs
+C:\Users\HP\Desktop\UMSA\SEXTO SEMESTRE\MULTIMEDIA INF-263\PRACTICA1\FiltroSuavizado\FiltroSuavizado\obj\Debug\net8.0-windows\FiltroSuavizado.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\UMSA\SEXTO SEMESTRE\MULTIMEDIA INF-263\PRACTICA1\FiltroSuavizado\FiltroSuavizado\bin\Debug\net8.0-windows\FiltroSuavizado.exe
+C:\Users\HP\Desktop\UMSA\SEXTO SEMESTRE\MULTIMEDIA INF-263\PRACTICA1\FiltroSuavizado\FiltroSuavizado\bin\Debug\net8.0-windows\FiltroSuavizado.deps.json
+C:\Users\HP\Desktop\UMSA\SEXTO SEMESTRE\MULTIMEDIA INF-263\PRACTICA1\FiltroSuavizado\FiltroSuavizado\bin\Debug\net8.0-windows\FiltroSuavizado.runtimeconfig.json
+C:\Users\HP\Desktop\UMSA\SEXTO SEMESTRE\MULTIMEDIA INF-263\PRACTICA1\FiltroSuavizado\FiltroSuavizado\bin\Debug\net8.0-windows\FiltroSuavizado.dll
+C:\Users\HP\Desktop\UMSA\SEXTO SEMESTRE\MULTIMEDIA INF-263\PRACTICA1\FiltroSuavizado\FiltroSuavizado\bin\Debug\net8.0-windows\FiltroSuavizado.pdb
+C:\Users\HP\Desktop\UMSA\SEXTO SEMESTRE\MULTIMEDIA INF-263\PRACTICA1\FiltroSuavizado\FiltroSuavizado\obj\Debug\net8.0-windows\FiltroSuavizado.dll
+C:\Users\HP\Desktop\UMSA\SEXTO SEMESTRE\MULTIMEDIA INF-263\PRACTICA1\FiltroSuavizado\FiltroSuavizado\obj\Debug\net8.0-windows\refint\FiltroSuavizado.dll
+C:\Users\HP\Desktop\UMSA\SEXTO SEMESTRE\MULTIMEDIA INF-263\PRACTICA1\FiltroSuavizado\FiltroSuavizado\obj\Debug\net8.0-windows\FiltroSuavizado.pdb
+C:\Users\HP\Desktop\UMSA\SEXTO SEMESTRE\MULTIMEDIA INF-263\PRACTICA1\FiltroSuavizado\FiltroSuavizado\obj\Debug\net8.0-windows\FiltroSuavizado.genruntimeconfig.cache
+C:\Users\HP\Desktop\UMSA\SEXTO SEMESTRE\MULTIMEDIA INF-263\PRACTICA1\FiltroSuavizado\FiltroSuavizado\obj\Debug\net8.0-windows\ref\FiltroSuavizado.dll
